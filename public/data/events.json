@@ -1,7 +1,7 @@
 {
   "promo": "DFASM1",
   "annee": "2026-2027",
-  "genere": "2026-12-02T04:46:32.505Z",
+  "genere": "2026-12-03T05:22:15.081Z",
   "nb": 231,
   "events": [
     {
@@ -1131,13 +1131,13 @@
       "date": "2026-12-11",
       "debut": "17:15",
       "fin": "19:45",
-      "matiere": "Urgences1",
-      "libelle": "Urgences1",
+      "matiere": "Urgences1 en attente de publi",
+      "libelle": "Urgences1 en attente de publi",
       "type": "conf",
       "site": "PSL105",
       "salle": "AMPHI F",
       "promo": "DFASM1",
-      "id": "2026-12-11-urgences1-17-15",
+      "id": "2026-12-11-urgences1-en-attente-de-publi-17-15",
       "source": "cycle1"
     },
     {
@@ -1172,26 +1172,26 @@
       "date": "2026-12-16",
       "debut": "17:15",
       "fin": "19:45",
-      "matiere": "MIT1",
-      "libelle": "MIT1",
+      "matiere": "MIT1 en attente de publi",
+      "libelle": "MIT1 en attente de publi",
       "type": "conf",
       "site": "PSL105",
       "salle": "AMPHI F",
       "promo": "DFASM1",
-      "id": "2026-12-16-mit1-17-15",
+      "id": "2026-12-16-mit1-en-attente-de-publi-17-15",
       "source": "cycle1"
     },
     {
       "date": "2026-12-17",
       "debut": "17:15",
       "fin": "18:30",
-      "matiere": "ortho  1/2",
-      "libelle": "ortho  1/2",
+      "matiere": "ortho 1/2 en cours en attente",
+      "libelle": "ortho 1/2 en cours en attente",
       "type": "conf",
       "site": "pas d'amphi",
       "salle": "zoom",
       "promo": "DFASM1",
-      "id": "2026-12-17-ortho-1-2-17-15",
+      "id": "2026-12-17-ortho-1-2-en-cours-en-attente-17-15",
       "source": "cycle1"
     },
     {
