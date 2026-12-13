@@ -1,7 +1,7 @@
 {
   "promo": "DFASM1",
   "annee": "2026-2027",
-  "genere": "2026-12-13T01:21:42.791Z",
+  "genere": "2026-12-13T14:46:43.189Z",
   "nb": 231,
   "events": [
     {
@@ -1131,13 +1131,13 @@
       "date": "2026-12-11",
       "debut": "17:15",
       "fin": "19:45",
-      "matiere": "Urgences1 en attente de publi",
-      "libelle": "Urgences1 en attente de publi",
+      "matiere": "Urgences1 ???",
+      "libelle": "Urgences1 ???",
       "type": "conf",
       "site": "PSL105",
       "salle": "AMPHI F",
       "promo": "DFASM1",
-      "id": "2026-12-11-urgences1-en-attente-de-publi-17-15",
+      "id": "2026-12-11-urgences1-17-15",
       "source": "cycle1"
     },
     {
@@ -1172,13 +1172,13 @@
       "date": "2026-12-16",
       "debut": "17:15",
       "fin": "19:45",
-      "matiere": "MIT1 en attente de publi",
-      "libelle": "MIT1 en attente de publi",
+      "matiere": "MIT1",
+      "libelle": "MIT1",
       "type": "conf",
       "site": "PSL105",
       "salle": "AMPHI F",
       "promo": "DFASM1",
-      "id": "2026-12-16-mit1-en-attente-de-publi-17-15",
+      "id": "2026-12-16-mit1-17-15",
       "source": "cycle1"
     },
     {
