@@ -1,7 +1,7 @@
 {
   "promo": "DFASM1",
   "annee": "2026-2027",
-  "genere": "2026-12-14T05:46:38.909Z",
+  "genere": "2026-12-15T02:20:24.732Z",
   "nb": 231,
   "events": [
     {
@@ -1131,8 +1131,8 @@
       "date": "2026-12-11",
       "debut": "17:15",
       "fin": "19:45",
-      "matiere": "Urgences1 ???",
-      "libelle": "Urgences1 ???",
+      "matiere": "Urgences1",
+      "libelle": "Urgences1",
       "type": "conf",
       "site": "PSL105",
       "salle": "AMPHI F",
@@ -1185,13 +1185,13 @@
       "date": "2026-12-17",
       "debut": "17:15",
       "fin": "18:30",
-      "matiere": "ortho 1/2 en cours en attente",
-      "libelle": "ortho 1/2 en cours en attente",
+      "matiere": "ortho 1/2",
+      "libelle": "ortho 1/2",
       "type": "conf",
       "site": "pas d'amphi",
       "salle": "zoom",
       "promo": "DFASM1",
-      "id": "2026-12-17-ortho-1-2-en-cours-en-attente-17-15",
+      "id": "2026-12-17-ortho-1-2-17-15",
       "source": "cycle1"
     },
     {
@@ -1406,25 +1406,27 @@
       "source": "deroule"
     },
     {
-      "date": "2027-01-15",
+      "date": "2027-01-14",
+      "debut": "18:15",
       "matiere": "RHUMATOLOGIE",
       "libelle": "Correction",
       "type": "cours",
       "site": "zoom",
       "promo": "DFASM1",
       "pole": "URRO1",
-      "id": "2027-01-15-rhumatologie-jj",
+      "id": "2027-01-14-rhumatologie-18-15",
       "source": "deroule"
     },
     {
-      "date": "2027-01-15",
+      "date": "2027-01-14",
+      "debut": "19:00",
       "matiere": "URGENCES-REA",
       "libelle": "Correction",
       "type": "cours",
       "site": "zoom",
       "promo": "DFASM1",
       "pole": "URRO1",
-      "id": "2027-01-15-urgences-rea-jj",
+      "id": "2027-01-14-urgences-rea-19-00",
       "source": "deroule"
     },
     {
@@ -2997,36 +2999,39 @@
       "source": "deroule"
     },
     {
-      "date": "2027-06-23",
-      "matiere": "ORTHOPEDIE",
-      "libelle": "Correction",
-      "type": "cours",
-      "site": "zoom",
-      "promo": "DFASM1",
-      "pole": "URRO2",
-      "id": "2027-06-23-orthopedie-jj",
-      "source": "deroule"
-    },
-    {
-      "date": "2027-06-23",
-      "matiere": "RHUMATOLOGIE",
-      "libelle": "Correction",
-      "type": "cours",
-      "site": "zoom",
-      "promo": "DFASM1",
-      "pole": "URRO2",
-      "id": "2027-06-23-rhumatologie-jj",
-      "source": "deroule"
-    },
-    {
-      "date": "2027-06-23",
+      "date": "2027-06-22",
+      "debut": "17:00",
       "matiere": "URGENCES-REA",
       "libelle": "Correction",
       "type": "cours",
       "salle": "zoom",
       "promo": "DFASM1",
       "pole": "URRO2",
-      "id": "2027-06-23-urgences-rea-jj",
+      "id": "2027-06-22-urgences-rea-17-00",
+      "source": "deroule"
+    },
+    {
+      "date": "2027-06-22",
+      "debut": "18:00",
+      "matiere": "RHUMATOLOGIE",
+      "libelle": "Correction",
+      "type": "cours",
+      "site": "zoom",
+      "promo": "DFASM1",
+      "pole": "URRO2",
+      "id": "2027-06-22-rhumatologie-18-00",
+      "source": "deroule"
+    },
+    {
+      "date": "2027-06-22",
+      "debut": "18:45",
+      "matiere": "ORTHOPEDIE",
+      "libelle": "Correction",
+      "type": "cours",
+      "site": "zoom",
+      "promo": "DFASM1",
+      "pole": "URRO2",
+      "id": "2027-06-22-orthopedie-18-45",
       "source": "deroule"
     },
     {
