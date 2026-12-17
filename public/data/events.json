@@ -1,7 +1,7 @@
 {
   "promo": "DFASM1",
   "annee": "2026-2027",
-  "genere": "2026-12-17T08:39:40.971Z",
+  "genere": "2026-12-17T15:54:52.974Z",
   "nb": 231,
   "events": [
     {
@@ -1188,8 +1188,8 @@
       "matiere": "ortho 1/2",
       "libelle": "ortho 1/2",
       "type": "conf",
-      "site": "pas d'amphi",
-      "salle": "zoom",
+      "site": "ZOOM",
+      "salle": "https://zoom.us/j/94202742527",
       "promo": "DFASM1",
       "id": "2026-12-17-ortho-1-2-17-15",
       "source": "cycle1"
